@@ -121,12 +121,3 @@ Run Recommenders (Popularity / Item-CF / SVD)
     v
 Generate Visualizations -> Save Results -> Report
 ```
-
-## 👨‍💻 Author & Acknowledgments
-
-- **Author:** Built as part of Cognevance Technologies AI & ML Internship Program.
-- **Project Reviewer:** Technical design and verification assisted by Mr. Panda.
-
-## 📧 Contact
-
-For queries: support@cognevance.online
