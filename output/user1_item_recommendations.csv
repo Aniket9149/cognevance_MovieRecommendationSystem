@@ -1,0 +1,11 @@
+movieId,predicted_score,title,genres
+344,10.27430417061041,Ace Ventura: Pet Detective (1994),Comedy
+318,10.169783740327363,"Shawshank Redemption, The (1994)",Crime|Drama
+104,9.78603532124902,Happy Gilmore (1996),Comedy
+2918,9.63073272492175,Ferris Bueller's Day Off (1986),Comedy
+32,9.6074585323575,Twelve Monkeys (a.k.a. 12 Monkeys) (1995),Mystery|Sci-Fi|Thriller
+380,9.601848023193096,True Lies (1994),Action|Adventure|Comedy|Romance|Thriller
+589,9.418883078346138,Terminator 2: Judgment Day (1991),Action|Sci-Fi
+364,9.35874382472305,"Lion King, The (1994)",Adventure|Animation|Children|Drama|Musical|IMAX
+778,9.267888948426863,Trainspotting (1996),Comedy|Crime|Drama
+377,9.227512876752204,Speed (1994),Action|Romance|Thriller

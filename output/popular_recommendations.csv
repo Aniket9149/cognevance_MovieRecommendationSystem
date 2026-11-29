@@ -1,0 +1,21 @@
+title,genres,avg_rating,num_ratings,weighted_score
+"Shawshank Redemption, The (1994)",Crime|Drama,4.429022082018927,317,4.32464695441087
+"Godfather, The (1972)",Crime|Drama,4.2890625,192,4.159691868879295
+Fight Club (1999),Action|Crime|Drama|Thriller,4.272935779816514,218,4.159124747271602
+Star Wars: Episode IV - A New Hope (1977),Action|Adventure|Sci-Fi,4.231075697211155,251,4.136695788268403
+"Usual Suspects, The (1995)",Crime|Mystery|Thriller,4.237745098039215,204,4.124588316018855
+Pulp Fiction (1994),Comedy|Crime|Drama|Thriller,4.197068403908795,307,4.1222561127977295
+Schindler's List (1993),Drama|War,4.225,220,4.120909008402923
+"Matrix, The (1999)",Action|Sci-Fi|Thriller,4.192446043165468,278,4.11172387886826
+Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Sci-Fi,4.2156398104265405,211,4.1097526140566645
+Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981),Action|Adventure,4.2075,200,4.098581729075157
+Forrest Gump (1994),Comedy|Drama|Romance|War,4.164133738601824,329,4.098009056118178
+"Dark Knight, The (2008)",Action|Crime|Drama|IMAX,4.238255033557047,149,4.093695639541655
+"Godfather: Part II, The (1974)",Crime|Drama,4.25968992248062,129,4.0929912417250796
+"Silence of the Lambs, The (1991)",Crime|Horror|Thriller,4.161290322580645,279,4.085548426348904
+"Princess Bride, The (1987)",Action|Adventure|Comedy|Fantasy|Romance,4.232394366197183,142,4.084090793066611
+Goodfellas (1990),Crime|Drama,4.25,126,4.083212683345394
+"Departed, The (2006)",Crime|Drama|Thriller,4.252336448598131,107,4.064620587699294
+American History X (1998),Crime|Drama,4.217054263565892,129,4.062264984741839
+Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),Comedy|War,4.268041237113402,97,4.06221382495775
+One Flew Over the Cuckoo's Nest (1975),Drama,4.203007518796992,133,4.0554395205944775

@@ -1,0 +1,11 @@
+movieId,predicted_rating,title,genres
+541,4.713016674757811,Blade Runner (1982),Action|Sci-Fi|Thriller
+344,4.677370732855121,Ace Ventura: Pet Detective (1994),Comedy
+5952,4.659488575101933,"Lord of the Rings: The Two Towers, The (2002)",Adventure|Fantasy
+2804,4.656517862687704,"Christmas Story, A (1983)",Children|Comedy
+4993,4.620962431468735,"Lord of the Rings: The Fellowship of the Ring, The (2001)",Adventure|Fantasy
+7153,4.619534358639147,"Lord of the Rings: The Return of the King, The (2003)",Action|Adventure|Drama|Fantasy
+1246,4.588610598076282,Dead Poets Society (1989),Drama
+4011,4.588176310285086,Snatch (2000),Comedy|Crime|Thriller
+858,4.587284756930284,"Godfather, The (1972)",Crime|Drama
+2300,4.581863209549933,"Producers, The (1968)",Comedy
