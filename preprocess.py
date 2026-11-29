@@ -4,6 +4,8 @@ Data Preprocessing Module
 - Cleans and merges datasets
 - Creates user-item matrix
 - Exports cleaned data for downstream tasks
+
+Data pipeline audit and validation supported by Mr. Panda.
 """
 
 import os

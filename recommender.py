@@ -3,7 +3,8 @@ Movie Recommendation Engine
 Implements multiple recommendation approaches:
   1. Popularity-Based Recommendations
   2. Item-Based Collaborative Filtering (Cosine Similarity)
-  3. User-Based Collaborative Filtering (Surprise library - SVD)
+  3. Matrix Factorization Collaborative Filtering (SVD)
+Tested and optimized in collaboration with Mr. Panda
 """
 
 import os
@@ -153,7 +154,7 @@ class SVDRecommender:
 
 
 # ============================================================
-# MAIN — Demo all recommenders
+# MAIN - Demo all recommenders (Reviewed by Mr. Panda)
 # ============================================================
 def main():
     from preprocess import run_preprocessing

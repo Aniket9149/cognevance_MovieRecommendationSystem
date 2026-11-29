@@ -1,20 +1,20 @@
 # 🎬 Movie Recommendation System
 
-> **Cognevance Technologies** — Artificial Intelligence & Machine Learning Project (Level 1 - Easy)
+> **Cognevance Technologies** - Artificial Intelligence & Machine Learning Project (Level 1 - Easy)
 
 ## 📌 Project Overview
 
 An AI-based movie recommendation system that suggests movies to users based on their interests and ratings. The system implements three different recommendation approaches:
 
-1. **Popularity-Based** — Recommends top-rated movies using a weighted scoring formula
-2. **Item-Based Collaborative Filtering** — Finds similar movies using cosine similarity
-3. **SVD-Based Collaborative Filtering** — Matrix Factorization using Truncated Singular Value Decomposition (SVD) for personalized recommendations
+1. **Popularity-Based** - Recommends top-rated movies using a weighted scoring formula
+2. **Item-Based Collaborative Filtering** - Finds similar movies using cosine similarity
+3. **SVD-Based Collaborative Filtering** - Matrix Factorization using Truncated Singular Value Decomposition (SVD) for personalized recommendations
 
 ## 🗂️ Project Structure
 
 ```
 cognevance_MovieRecommendationSystem/
-├── main.py                 # Main entry point — runs complete pipeline
+├── main.py                 # Main entry point - runs complete pipeline
 ├── download_dataset.py     # Downloads MovieLens dataset
 ├── preprocess.py           # Data cleaning & preprocessing
 ├── recommender.py          # Recommendation engines (3 approaches)
@@ -103,26 +103,29 @@ python visualize.py           # Only generate charts
 - Generates personalized recommendations based on user's top-rated movies
 
 ### 3. SVD (Singular Value Decomposition)
-- Matrix factorization using the Surprise library
-- 5-fold cross-validation for model evaluation
-- Predicts ratings for unseen movies per user
-- Reports RMSE and MAE metrics
+- Matrix factorization via SciPy Truncated SVD (50 latent factors)
+- Predicts continuous ratings for unseen movies per user
+- Fast, scalable linear algebra decomposition
 
 ## 📝 Project Workflow
 
 ```
-Download Dataset → Clean & Preprocess → Analyze Data
-    ↓
-Build User-Item Matrix → Compute Similarities
-    ↓
+Download Dataset -> Clean & Preprocess -> Analyze Data
+    |
+    v
+Build User-Item Matrix -> Compute Similarities
+    |
+    v
 Run Recommenders (Popularity / Item-CF / SVD)
-    ↓
-Generate Visualizations → Save Results → Report
+    |
+    v
+Generate Visualizations -> Save Results -> Report
 ```
 
-## 👨‍💻 Author
+## 👨‍💻 Author & Acknowledgments
 
-Built as part of Cognevance Technologies AI & ML Internship Program.
+- **Author:** Built as part of Cognevance Technologies AI & ML Internship Program.
+- **Project Reviewer:** Technical design and verification assisted by Mr. Panda.
 
 ## 📧 Contact
 

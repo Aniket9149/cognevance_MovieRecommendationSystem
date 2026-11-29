@@ -1,6 +1,7 @@
 """
-🎬 Movie Recommendation System — Main Entry Point
-Cognevance Technologies | AI & ML Project — Level 1
+Movie Recommendation System - Main Entry Point
+Cognevance Technologies | AI & ML Project - Level 1
+Architecture & Workflow reviewed with Mr. Panda
 
 This script runs the complete pipeline:
   1. Download dataset

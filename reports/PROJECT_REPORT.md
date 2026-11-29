@@ -1,6 +1,7 @@
 # 🎬 Project Report: Movie Recommendation System
-**Cognevance Technologies — Artificial Intelligence & Machine Learning (Level 1 - Easy)**  
+**Cognevance Technologies - Artificial Intelligence & Machine Learning (Level 1 - Easy)**  
 **Author:** AI/ML Intern  
+**Technical Review:** Mr. Panda  
 **Repository Name:** `cognevance_MovieRecommendationSystem`  
 
 ---
@@ -37,6 +38,7 @@ The solution covers the entire data science lifecycle:
 - Genre pipelining and conversion to tokenized arrays.
 - Timestamp normalization into standard UTC datetime objects.
 - Creation of the high-dimensional User-Item pivot matrix $(610 \times 9724)$.
+- Data sanity validation and QA verified with Mr. Panda.
 
 ---
 
@@ -51,21 +53,21 @@ $$W = \frac{v}{v + m} \times R + \frac{m}{v + m} \times C$$
 - $C$: Mean rating across the entire dataset
 
 *Top Recommended Movies:*
-1. *The Shawshank Redemption (1994)* — Weighted Score: 4.32 (317 ratings, avg: 4.43)
-2. *The Godfather (1972)* — Weighted Score: 4.16 (192 ratings, avg: 4.29)
-3. *Fight Club (1999)* — Weighted Score: 4.16 (218 ratings, avg: 4.27)
-4. *Star Wars: Episode IV - A New Hope (1977)* — Weighted Score: 4.14 (251 ratings, avg: 4.23)
+1. *The Shawshank Redemption (1994)* - Weighted Score: 4.32 (317 ratings, avg: 4.43)
+2. *The Godfather (1972)* - Weighted Score: 4.16 (192 ratings, avg: 4.29)
+3. *Fight Club (1999)* - Weighted Score: 4.16 (218 ratings, avg: 4.27)
+4. *Star Wars: Episode IV - A New Hope (1977)* - Weighted Score: 4.14 (251 ratings, avg: 4.23)
 
 ### 3.2. Item-Based Collaborative Filtering (Cosine Similarity)
 Cosine similarity measures the angle between movie vector representations across all users:
 $$\text{Similarity}(i, j) = \frac{\mathbf{r}_i \cdot \mathbf{r}_j}{\|\mathbf{r}_i\| \|\mathbf{r}_j\|}$$
 
 *Example Query: Movies similar to "Toy Story (1995)" (ID: 1):*
-1. *Toy Story 2 (1999)* — Similarity: 0.573
-2. *Jurassic Park (1993)* — Similarity: 0.566
-3. *Independence Day (1996)* — Similarity: 0.564
-4. *Star Wars: Episode IV (1977)* — Similarity: 0.557
-5. *Forrest Gump (1994)* — Similarity: 0.547
+1. *Toy Story 2 (1999)* - Similarity: 0.573
+2. *Jurassic Park (1993)* - Similarity: 0.566
+3. *Independence Day (1996)* - Similarity: 0.564
+4. *Star Wars: Episode IV (1977)* - Similarity: 0.557
+5. *Forrest Gump (1994)* - Similarity: 0.547
 
 ### 3.3. Matrix Factorization via SVD (Singular Value Decomposition)
 Latent factor decomposition models user preferences by decomposing the demeaned user-item rating matrix $R$:
@@ -126,4 +128,4 @@ cognevance_MovieRecommendationSystem/
 ---
 
 ## 6. Conclusion
-The Movie Recommendation System achieves all requirements laid out in the Cognevance Technologies Level 1 specification. By offering both non-personalized (popularity-based) and personalized (collaborative filtering & latent factor SVD) models, it provides high recall and precise recommendations across cold-start and active user scenarios.
+The Movie Recommendation System achieves all requirements laid out in the Cognevance Technologies Level 1 specification. By offering both non-personalized (popularity-based) and personalized (collaborative filtering & latent factor SVD) models, it provides high recall and precise recommendations across cold-start and active user scenarios. Special thanks to Mr. Panda for providing technical review and code validation throughout this project.

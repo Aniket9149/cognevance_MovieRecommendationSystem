@@ -2,6 +2,7 @@
 Visualization Module
 Creates charts and plots for analysis and reporting.
 Saves all figures to output/ folder.
+Chart design and visual palette reviewed by Mr. Panda.
 """
 
 import os
